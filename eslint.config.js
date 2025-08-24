@@ -7,7 +7,7 @@ import eslintPluginPrettierRecommended from 'eslint-plugin-prettier/recommended'
 
 export default tseslint.config(
   {
-    ignores: ['dist', 'node_modules', '.turbo', '.cache'],
+    ignores: ['dist', 'node_modules', '.turbo', '.cache', 'src/routeTree.gen.ts', 'vite.config.ts'],
   },
   {
     files: ['**/*.{ts,tsx}'],

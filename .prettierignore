@@ -6,3 +6,6 @@ dist
 
 # Ignore dependency locks
 package-lock.json
+
+# Ignore specific config files
+src/routeTree.gen.ts

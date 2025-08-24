@@ -1,13 +1,20 @@
+import { createFileRoute } from '@tanstack/react-router';
 import { useState } from 'react';
-import reactLogo from './assets/react.svg';
+import reactLogo from '../assets/react.svg';
 import viteLogo from '/vite.svg';
-import './App.css';
+import '../App.css';
 
-function App() {
+export const Route = createFileRoute('/')({
+  component: Index,
+});
+
+function Index() {
   const [count, setCount] = useState(0);
-
   return (
-    <>
+    <main>
+      <h1>Welcome to MailBandit</h1>
+      <p>Your all-in-one email solution.</p>
+      {/* Vite + React Demo UI */}
       <div>
         <a href="https://vite.dev" target="_blank">
           <img src={viteLogo} className="logo" alt="Vite logo" />
@@ -24,8 +31,7 @@ function App() {
         </p>
       </div>
       <p className="read-the-docs">Click on the Vite and React logos to learn more</p>
-    </>
+      {/* End Vite + React Demo UI */}
+    </main>
   );
 }
-
-export default App;

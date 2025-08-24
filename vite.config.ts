@@ -4,6 +4,7 @@ import { cloudflare } from '@cloudflare/vite-plugin';
 import eslint from 'vite-plugin-eslint';
 import tailwindcss from '@tailwindcss/vite';
 import { tanstackRouter } from '@tanstack/router-plugin/vite';
+import path from 'path';
 
 export default defineConfig({
   plugins: [
@@ -17,4 +18,9 @@ export default defineConfig({
     eslint(),
     tailwindcss(),
   ],
+  resolve: {
+    alias: {
+      '@': path.resolve(__dirname, './src'),
+    },
+  },
 });
